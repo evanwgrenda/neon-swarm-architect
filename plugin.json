@@ -1,0 +1,21 @@
+{
+  "name": "neon-swarm-architect",
+  "displayName": "Neon Swarm Architect — /swarm Prompt & Playbook Skill",
+  "version": "1.0.0",
+  "description": "Designs, audits, and generates high-throughput Antigravity /swarm prompts informed by 12-hour benchmark data: mode selection (/goal vs /swarm vs run_workflow), Neon+Hydrogen model pairing, externalized issue state, rebase-before-lock merges, and worker pool pacing.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Evan Grenda",
+    "url": "https://github.com/evanwgrenda"
+  },
+  "homepage": "https://github.com/evanwgrenda/neon-swarm-architect",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/evanwgrenda/neon-swarm-architect.git"
+  },
+  "suggestedPrompts": [
+    "Draft a /swarm prompt for this repository based on our open issues and test suite",
+    "Audit my draft /swarm prompt for coordinator bottlenecks, merge races, and token waste",
+    "Should I use /goal, /swarm, or /swarm + run_workflow here, and which models should I pair?"
+  ]
+}
