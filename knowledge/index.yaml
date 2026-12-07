@@ -1,0 +1,21 @@
+# Progressive Context Disclosure Index — neon-swarm-architect
+# Read this index first, then load ONLY the specific files relevant to your task.
+
+version: 1
+repo: neon-swarm-architect
+
+folders:
+  - path: architecture
+    summary: Plugin packaging layout, Tier G/S/M/L model, and Goal Contract mechanics.
+  - path: decisions
+    summary: Durable design choices backed by our controlled double-blind A/B benchmark.
+  - path: operations
+    summary: Validation gates, portable shell script testing, and release checklist.
+
+files:
+  - path: architecture/plugin-design.md
+    summary: Zero-duplication Antigravity plugin layout, 11 Swarm Laws, and Goal/Exit Gate architecture.
+  - path: decisions/v1-1-benchmark-upgrades.md
+    summary: Empirical findings from our 4-suite A/B test (Basic /swarm vs Architect) driving v1.1.0 upgrades.
+  - path: operations/release-and-validation.md
+    summary: Plugin validation, macOS/Linux script smoke tests, and GitHub publish flow.

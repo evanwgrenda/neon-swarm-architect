@@ -1,8 +1,8 @@
 {
   "name": "neon-swarm-architect",
-  "displayName": "Neon Swarm Architect — /swarm Prompt & Playbook Skill",
-  "version": "1.0.0",
-  "description": "Designs, audits, and generates high-throughput Antigravity /swarm prompts informed by 12-hour benchmark data: mode selection (/goal vs /swarm vs run_workflow), Neon+Hydrogen model pairing, externalized issue state, rebase-before-lock merges, and worker pool pacing.",
+  "displayName": "Neon Swarm Architect — /goal & /swarm Prompt Skill",
+  "version": "1.1.0",
+  "description": "Designs, audits, and generates goal-locked Antigravity /goal and /swarm prompts grounded in multi-agent benchmarks: mode selection (Tier G/S/M/L), no-early-exit Goal Contracts, Neon+Hydrogen pairing, macOS/Linux short-lock landing, and preflight repo auditing.",
   "logo": "assets/logo.svg",
   "author": {
     "name": "Evan Grenda",
@@ -14,8 +14,8 @@
     "url": "https://github.com/evanwgrenda/neon-swarm-architect.git"
   },
   "suggestedPrompts": [
-    "Draft a /swarm prompt for this repository based on our open issues and test suite",
-    "Audit my draft /swarm prompt for coordinator bottlenecks, merge races, and token waste",
-    "Should I use /goal, /swarm, or /swarm + run_workflow here, and which models should I pair?"
+    "Draft a goal-locked /goal /swarm prompt for this repo so it finishes completely without stopping early",
+    "Audit my draft /swarm prompt for missing exit gates, coordinator bottlenecks, merge races, and token waste",
+    "Should I use /goal, Tier S/M /swarm, or Tier L /swarm + run_workflow here, and which models should I pair?"
   ]
 }
